@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4efe7" />
+    <meta
+      name="description"
+      content="Portfolio de Ranielli Soares, desenvolvedor full stack focado em React Native, web e software sob medida."
+    />
+    <title>Ranielli Soares | Portfolio</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="bg-orbit bg-orbit-1" aria-hidden="true"></div>
+    <div class="bg-orbit bg-orbit-2" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <div class="scroll-progress" aria-hidden="true">
+      <span id="scrollProgressBar"></span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Ir para o topo">
+        <span class="brand-mark">RS</span>
+        <span>
+          <strong>Ranielli Soares</strong>
+          <small>Portfolio</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegacao principal">
+        <a href="#about">Sobre</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projetos</a>
+        <a href="#contact">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="Alternar tema">
+          <span class="theme-toggle-track" aria-hidden="true">
+            <span class="theme-toggle-thumb"></span>
+          </span>
+          <span class="theme-toggle-label">Tema</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navegacao mobile" hidden>
+      <a href="#about">Sobre</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projetos</a>
+      <a href="#contact">Contato</a>
+    </nav>
+
+    <main id="top">
+      <section class="hero section reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">Desenvolvedor full stack | React Native | Web</p>
+          <h1>
+            Construo produtos digitais com foco em experiencia, clareza e entrega.
+          </h1>
+          <p class="hero-text">
+            Sou Ranielli Soares, estudante de Ciencia da Computacao e desenvolvedor full stack.
+            Trabalho com web, apps mobile, bancos de dados e sistemas completos, sempre buscando
+            solucao limpa, funcional e facil de evoluir.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Ver projetos</a>
+            <a class="button button-secondary" href="#contact">Falar comigo</a>
+          </div>
+
+          <ul class="hero-metrics" aria-label="Destaques profissionais">
+            <li>
+              <strong>Full stack</strong>
+              <span>Web, mobile e backend</span>
+            </li>
+            <li>
+              <strong>React Native</strong>
+              <span>Apps e interfaces modernas</span>
+            </li>
+            <li>
+              <strong>Dados</strong>
+              <span>PostgreSQL e MySQL</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="profile-card">
+            <div class="profile-avatar" aria-hidden="true">
+              <span>RS</span>
+            </div>
+            <div>
+              <p class="profile-label">Disponivel para novos projetos</p>
+              <h2>Interfaces, sistemas e apps sob medida.</h2>
+            </div>
+            <p>
+              Experiencia em suporte ao usuario, analise de automacao WCS e desenvolvimento de
+              solucao do zero para web e mobile.
+            </p>
+          </div>
+
+          <div class="mini-grid">
+            <article>
+              <span>Frontend</span>
+              <strong>UX responsiva</strong>
+            </article>
+            <article>
+              <span>Backend</span>
+              <strong>APIs e regras</strong>
+            </article>
+            <article>
+              <span>Mobile</span>
+              <strong>React Native</strong>
+            </article>
+            <article>
+              <span>Banco</span>
+              <strong>PostgreSQL / MySQL</strong>
+            </article>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section about reveal" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">Sobre mim</p>
+          <h2>Um perfil tecnico com foco em construir, integrar e entregar.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <p>
+              Meu nome e Ranielli Soares. Trabalho desenvolvendo sites, aplicativos mobile, sistemas
+              completos e automatizacoes que ajudam pessoas e negocios a evoluir com mais eficiencia.
+            </p>
+            <p>
+              Venho de uma base pratica, com passagem por suporte ao usuario final e analise de
+              automacao WCS, o que me ajudou a enxergar software com foco em problema real, usabilidade
+              e manutencao.
+            </p>
+          </div>
+
+          <div class="about-list">
+            <div>
+              <span>Foco atual</span>
+              <strong>React Native, Node.js, C# e Kotlin</strong>
+            </div>
+            <div>
+              <span>Stack principal</span>
+              <strong>Web, mobile e banco de dados</strong>
+            </div>
+            <div>
+              <span>Objetivo</span>
+              <strong>Projetos consistentes e oportunidade de crescimento</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Tecnologias e praticas que uso para entregar produto de verdade.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Frontend</h3>
+            <p>Interfaces responsivas, acessiveis e com movimento sutil.</p>
+            <ul>
+              <li>React</li>
+              <li>Next.js</li>
+              <li>HTML, CSS e JavaScript</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Mobile</h3>
+            <p>Apps com foco em fluxo claro, performance e consistencia visual.</p>
+            <ul>
+              <li>React Native</li>
+              <li>Kotlin</li>
+              <li>Consumo de APIs</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Backend e dados</h3>
+            <p>Estrutura para regras, persistencia e integracao entre sistemas.</p>
+            <ul>
+              <li>Node.js</li>
+              <li>C#</li>
+              <li>PostgreSQL e MySQL</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Projetos</p>
+          <h2>Uma base pronta para conectar seus repositorios e demos ao vivo.</h2>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </section>
+
+      <section class="section contact reveal" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Contato</p>
+          <h2>Se quiser tirar uma ideia do papel, este e o ponto de partida.</h2>
+        </div>
+
+        <div class="contact-panel">
+          <p>
+            Estou aberto a novos projetos, parcerias e oportunidades. Se quiser conversar sobre web,
+            mobile ou sistema sob medida, me chame pelos links abaixo.
+          </p>
+
+          <div class="contact-links">
+            <a class="button button-primary" href="mailto:ranielle.988@gmail.com">Email</a>
+            <a class="button button-secondary" href="https://www.linkedin.com/in/ranielli-soares" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a class="button button-secondary" href="https://instagram.com/Ranielle_soares" target="_blank" rel="noreferrer">Instagram</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Ranielli Soares | Portfolio.</p>
+      <a href="#top">Voltar ao topo</a>
+    </footer>
+  </body>
+</html>
